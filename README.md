@@ -1,3 +1,14 @@
+---
+title: Docurizzer
+emoji: 📄
+colorFrom: blue
+colorTo: purple
+sdk: streamlit
+sdk_version: "1.32.0"
+app_file: app.py
+pinned: false
+---
+
 # 📄🖼 Docurizzer - Document Summarizer
 
 A Streamlit application that extracts text from PDFs and images, then summarizes them using AI.
