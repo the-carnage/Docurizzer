@@ -6,12 +6,11 @@ import pdfplumber
 import tempfile
 import os
 
-# Page config
 st.set_page_config(page_title="Docurizzer - Document Summarizer", layout="centered")
 st.title("📄🖼 Docurizzer")
 st.markdown("*Extract and summarize text from documents, images, or paste your own text*")
 
-# Load summarization model
+
 @st.cache_resource
 def load_model():
     return pipeline("summarization", model="t5-small")
@@ -30,7 +29,7 @@ def extract_text_from_pdf(file_path):
                 text += page_text
     return text
 
-# Input method selection
+
 input_method = st.radio(
     "Choose input method:",
     ["📝 Paste Text", "📄 Upload PDF", "🖼 Upload Image"],
